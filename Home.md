@@ -1,0 +1,3 @@
+Welcome to the jjat_2 wiki!
+
+The inner workings of the game should be describe here... eventually...
