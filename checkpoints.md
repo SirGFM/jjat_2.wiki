@@ -7,7 +7,7 @@ back to the last set checkpoint.
 
 ## How-to-create
 
-Checkpoints are triggers of type `checkpoint`. It has no "sprite", it's graphics
+Checkpoints are triggers of type `checkpoint`. It has no "sprite", as it's graphics
 is placed within the tilemap itself.
 
 Checkpoints must be placed above the ground, and the target position is 2 tiles
